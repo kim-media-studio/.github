@@ -14,6 +14,7 @@ Kim Media chia sẻ nội dung, tài liệu và thảo luận về truyền thô
 
 ## Bắt đầu từ đâu
 
+- Xem [toàn bộ liên kết chính thức của Kim Media](https://github.com/orgs/kim-media-studio/discussions/2).
 - Tham gia thảo luận tại [Kim Media Discussions](https://github.com/orgs/kim-media-studio/discussions).
 - Xem hồ sơ công khai tại [kim-media-studio/.github](https://github.com/kim-media-studio/.github).
 
